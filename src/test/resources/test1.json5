@@ -1,0 +1,57 @@
+{
+  "author": "gittors",
+  "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1",
+  "homeUrl": "https://www.freeok.info",
+  "cateManual": {
+    "电影": "1",
+    "电视剧": "2",
+    "动漫": "3"
+  },
+  // Home Summary ================================================
+  "homeVodNode": "//div[contains(@class,'module-items module-poster-items-base')]/a",
+  "homeVodName": "@title",
+  "homeVodId": "@href",
+  "homeVodImg": "//img/@data-original",
+  "homeVodMark": "",
+  // Category Summary =================================================
+  "cateUrl": "/vod-show/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html",
+  "cateVodNode": "//div[contains(@class,'module-items module-poster-items-base')]/a",
+  "cateVodName": "@title",
+  "cateVodId": "@href",
+  "cateVodImg": "//img/@data-original",
+  "cateVodMark": "",
+  // Category Details ================================================
+  "dtUrl": "{vid}",
+  "dtNode": "//div[contains(@class,'main')]/div[@class='content']",
+  "dtName": "//div[contains(@class,'module module-info')]//h1/text()",
+  "dtImg": "//div[contains(@class,'module module-info')]//img/@data-original",
+  "dtCate": "",
+  "dtArea": "//div[@class='module-info-heading']/div[@class='module-info-tag']/div[2]/text()",
+  "dtYear": "//div[@class='module-info-heading']/div[@class='module-info-tag']/div[1]/text()",
+  "dtDirector": "//div[@class='module-info-content']/div[1]/div[span='导演：']//a/text()",
+  "dtActor": "//div[@class='module-info-content']/div[1]/div[span='主演：']//a/text()",
+  "dtMark": "",
+  "dtDesc": "//div[@class='module-info-content']/div//p/text()",
+  // Playlist =========================================================
+  "dtFromNode": "//div[@class='module']//h2[contains(text(),'在线')]/parent::div//div[@id='y-playList']/div",
+  "dtFromName": "concat(/span/text(), /small/text())",
+  //  基于doc
+  "dtUrlNode": "//div[@class='module']//h2[contains(text(),'在线')]/parent::div/../div//div[@class='module-play-list']",
+  "dtUrlSubNode": "//a",
+  "dtUrlName": "/span/text()",
+  "dtUrlId": "/@href",
+
+  // Play Content ================================================
+  "playUrl": "{playUrl}",
+  "playUa": "",
+  // Search Results ================================================
+  "searchUrl": "/vod-so/{wd}-------------.html",
+  "scVodNode": "//div[contains(@class,'module-card-items')]/div",
+  "scVodName": "//a//img/@alt",
+  "scVodId": "//a/@href",
+  "scVodIdR": "",
+  "scVodImg": "//img/@data-original",
+  "scVodMark": ""
+  // Filters =======================================================
+
+}
